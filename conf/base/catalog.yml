@@ -1,0 +1,55 @@
+telco_churn_raw:
+    type: pandas.CSVDataset
+    filepath: data/01_raw/telco_customer_churn.csv
+    load_args:
+        sep: ','
+
+telco_churn_cleaned:
+    type: pandas.CSVDataset
+    filepath: data/02_intermediate/telco_customer_churn_cleaned.csv
+    save_args:
+        index: false
+
+telco_churn_features:
+    type: pandas.CSVDataset
+    filepath: data/04_feature/telco_customer_churn_features.csv
+    save_args:
+        index: false
+
+X_train:
+    type: pandas.CSVDataset
+    filepath: data/05_model_input/X_train.csv
+    save_args:
+        index: false
+
+X_test:
+    type: pandas.CSVDataset
+    filepath: data/05_model_input/X_test.csv
+    save_args:
+        index: false
+
+y_train:
+    type: pandas.CSVDataset
+    filepath: data/05_model_input/y_train.csv
+    save_args:
+        index: false
+
+y_test:
+    type: pandas.CSVDataset
+    filepath: data/05_model_input/y_test.csv
+    save_args:
+        index: false
+
+churn_model:
+    type: pickle.PickleDataset
+    filepath: data/06_models/churn_model.pkl
+
+churn_metrics:
+    type: json.JSONDataset
+    filepath: data/08_reporting/churn_metrics.json
+
+churn_scores:
+    type: pandas.CSVDataset
+    filepath: data/07_model_output/churn_scores.csv
+    save_args:
+        index: false

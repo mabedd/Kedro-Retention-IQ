@@ -1,0 +1,6 @@
+model_options:
+    test_size: 0.2
+    random_state: 42
+    max_iter: 1000
+    C: 1.0
+    risk_threshold: 0.5
